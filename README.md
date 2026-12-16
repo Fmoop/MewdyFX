@@ -4,15 +4,15 @@ Eight stereo pedals in a single insert. Arrange 46 models on a touch-friendly bo
 
 **Build 1040 · Version 1.0.1040** targets **MPC and Force firmware 3.11** and uses the [Akai MPC Plugin Builder SDK 1.2](https://github.com/inmusic-software/mpc-plugin-builder-sdk). The SDK's standalone minimum is MPC OS 3.10.1. FMooP tested this build on **MPC One (Gen2)** and **Akai Force**, both running **firmware 3.11.0**, on 16 December 2026. See [validation](#validation) for current test coverage.
 
-**Windows maintenance update: 1.0.1041 RC1** (16 December 2026). Fixes disappearing GLOBAL division controls in MPC Desktop. Standalone hardware remains on 1.0.1040. Both platform packages are distributed through the v1.0.1040 GitHub release, which contains exactly one standalone SDK archive. The RC1 is a package-only skin update; its DSP binaries remain Build 1040. FMooP confirmed all 10 final functional checks on Windows 11 with MPC Desktop 3.11.0 on 16 December 2026.
+**Windows maintenance update: 1.0.1041 RC1** (16 December 2026). Fixes disappearing GLOBAL division controls in MPC Desktop. Standalone hardware remains on 1.0.1040. The current Windows release is now published in the dedicated [MewdyFX-Windows repository](https://github.com/Fmoop/MewdyFX-Windows). This repository remains the standalone MPC/Force release channel. The RC1 is a package-only skin update; its DSP binaries remain Build 1040. FMooP confirmed all 10 final functional checks on Windows 11 with MPC Desktop 3.11.0 on 16 December 2026.
 
 | Platform | Version | Download |
 | --- | --- | --- |
 | Standalone MPC and Force, ARM32 and ARM64 | 1.0.1040 (stable) | [Hardware SDK ZIP](https://github.com/Fmoop/MewdyFX/releases/download/v1.0.1040/MewdyFX-1.0.1040-mpc-sdk.zip) |
-| MPC Desktop on Windows x64 | 1.0.1041 RC1 (Windows maintenance package) | [Windows maintenance ZIP](https://github.com/Fmoop/MewdyFX/releases/download/v1.0.1040/MewdyFX-1041-Windows-x64-RC1.zip) |
-| MPC Desktop on Windows x64 | 1.0.1040 (previous stable) | [Windows rollback ZIP](https://github.com/Fmoop/MewdyFX/releases/download/v1.0.1040/MewdyFX-1040-Windows-x64.zip) |
+| MPC Desktop on Windows x64 | 1.0.1041 RC1 (Windows maintenance package) | [Windows maintenance ZIP](https://github.com/Fmoop/MewdyFX-Windows/releases/download/v1.0.1041-rc1/MewdyFX-1041-Windows-x64-RC1.zip) |
+| MPC Desktop on Windows x64 | 1.0.1040 (legacy rollback, retained temporarily) | [Windows rollback ZIP](https://github.com/Fmoop/MewdyFX/releases/download/v1.0.1040/MewdyFX-1040-Windows-x64.zip) |
 
-[Release downloads](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1040) · [RC1 SHA-256](SHA256SUMS-1041-RC1.txt) · [Native Windows test report](TESTING-WINDOWS.md)
+[Release downloads](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1040) · [Windows releases](https://github.com/Fmoop/MewdyFX-Windows/releases) · [RC1 SHA-256](https://github.com/Fmoop/MewdyFX-Windows/blob/main/SHA256SUMS.txt) · [Native Windows test report](https://github.com/Fmoop/MewdyFX-Windows/blob/main/TESTING-WINDOWS.md)
 
 [OpenMPC listing](https://open-mpc.github.io/#p=mewdyfx) · [Release and checksums](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1040) · [Changes](CHANGELOG.md) · [Support](https://github.com/Fmoop/MewdyFX/issues)
 
@@ -35,7 +35,7 @@ For a manual install, extract the hardware ZIP on your computer. Place its compl
 
 ## MPC Desktop on Windows x64
 
-Close MPC Desktop (target version 3.10.2 or later on Intel or AMD). Back up your projects, presets and current plugin folder. Download the Windows maintenance ZIP above for the GLOBAL rendering fix. It is the tested RC1 package, distributed alongside the standalone SDK archive in the v1.0.1040 release. Move the old plugin folder outside the search path and extract the Windows ZIP into `Documents\MPC 3\VST2 Plugins\` under the actual Windows Documents folder. Keep the entire plugin folder together, including the shared ARM files. Reopen MPC and use **Tools → Rescan 'External' Plugins** if needed. The DLL is unsigned. This package is designed for MPC Desktop and does not include VST3. Keep only one version installed (UID `MwF2`). If the RC1 causes problems, close MPC Desktop and restore the backed-up 1040 installation. Use a copy of your project for testing.
+Close MPC Desktop (target version 3.10.2 or later on Intel or AMD). Back up your projects, presets and current plugin folder. Download the Windows maintenance ZIP above for the GLOBAL rendering fix. It is the tested RC1 package, now published separately in [MewdyFX-Windows](https://github.com/Fmoop/MewdyFX-Windows/releases/tag/v1.0.1041-rc1). Move the old plugin folder outside the search path and extract the Windows ZIP into `Documents\MPC 3\VST2 Plugins\` under the actual Windows Documents folder. Keep the entire plugin folder together, including the shared ARM files. Reopen MPC and use **Tools → Rescan 'External' Plugins** if needed. The DLL is unsigned. This package is designed for MPC Desktop and does not include VST3. Keep only one version installed (UID `MwF2`). If the RC1 causes problems, close MPC Desktop and restore the backed-up 1040 installation. Use a copy of your project for testing.
 
 ![Build 1040 SPACE page, MPC Desktop SDK preview](media/windows.png)
 
@@ -62,7 +62,7 @@ The [archived 1035 demo](https://github.com/Fmoop/MewdyFX/blob/v1.0.1035/media/M
 
 ## Validation
 
-- Build 1040 hardware and Windows packages passed the SDK layout checks. The Windows DLL passed host tests under Wine at 44.1, 48 and 96 kHz. On 16 December 2026, FMooP reported 10/10 successful native Windows x64 MPC Desktop functional checks, then identified a rendering issue affecting three GLOBAL controls. The Windows skin hotfix was subsequently confirmed to work without problems. The final versioned 1041 RC1 package subsequently passed all 10 developer-reported native functional checks on Windows 11 with MPC Desktop 3.11.0 on 16 December 2026, including the three corrected GLOBAL controls, preset recall and project state retention. See [Windows test details](TESTING-WINDOWS.md).
+- Build 1040 hardware and Windows packages passed the SDK layout checks. The Windows DLL passed host tests under Wine at 44.1, 48 and 96 kHz. On 16 December 2026, FMooP reported 10/10 successful native Windows x64 MPC Desktop functional checks, then identified a rendering issue affecting three GLOBAL controls. The Windows skin hotfix was subsequently confirmed to work without problems. The final versioned 1041 RC1 package subsequently passed all 10 developer-reported native functional checks on Windows 11 with MPC Desktop 3.11.0 on 16 December 2026, including the three corrected GLOBAL controls, preset recall and project state retention. See [Windows test details](https://github.com/Fmoop/MewdyFX-Windows/blob/main/TESTING-WINDOWS.md).
 - A modified 1035 state loaded in 1040 with 322 matching parameter values and a byte-identical 14,272-byte chunk in ARM32 and ARM64 emulation. FMooP reports successful hardware tests on MPC One (Gen2) and Akai Force running firmware 3.11.0 on 16 December 2026. Back up your own projects before migrating.
 - Local CPU stress tests on Linux x86-64 included a missed block deadline. No CPU figure for real MPC hardware is claimed. [Device reports](tested.json) apply to the exact versions listed there.
 
