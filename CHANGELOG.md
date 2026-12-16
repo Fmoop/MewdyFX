@@ -2,7 +2,7 @@
 
 ## 1.0.1041 RC1 · FMooP
 
-Windows-only maintenance pre-release, 16 December 2026.
+Windows-only maintenance package, 16 December 2026. Distributed as an additional asset of the v1.0.1040 release to retain the OpenMPC standalone catalog's required single SDK archive.
 
 - Fixed disappearing DELAY L DIV, DELAY R DIV and MOD DIV rotary controls on the GLOBAL page in MPC Desktop.
 - Retained all 61 animation frames per rotary control, all 46 effect algorithms, all 322 parameter positions, UID `MwF2` and V8 preset state format.
@@ -10,7 +10,7 @@ Windows-only maintenance pre-release, 16 December 2026.
 - FMooP confirmed the underlying Windows hotfix and subsequently the final versioned RC1 package: 10/10 functional checks passed on Windows 11 with MPC Desktop 3.11.0 on 16 December 2026. See [Windows test report](TESTING-WINDOWS.md).
 - Standalone MPC and Force remain on 1.0.1040. The private source generator still needs to incorporate the fix before a full source-based rebuild.
 
-[Release and download](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1041-rc1) · [SHA-256](SHA256SUMS-1041-RC1.txt)
+[Release and download](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1040) · [SHA-256](SHA256SUMS-1041-RC1.txt)
 
 ## 1.0.1040 · FMooP
 

@@ -25,7 +25,7 @@ The developer subsequently confirmed that the patched Windows package worked wit
 
 ## 1.0.1041 RC1
 
-The published [Windows maintenance pre-release](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1041-rc1) packages the confirmed skin correction with updated package metadata. The final versioned package was separately confirmed by FMooP in native MPC Desktop on 16 December 2026 (Windows 11 x64, MPC Desktop 3.11.0): 10/10 checks passed, no additional issues reported. The DSP binaries still report Build 1040. Standalone MPC and Force remain on 1.0.1040; no ARM test of the RC1 package is claimed.
+The published [Windows maintenance package](https://github.com/Fmoop/MewdyFX/releases/download/v1.0.1040/MewdyFX-1041-Windows-x64-RC1.zip) packages the confirmed skin correction with updated package metadata. The final versioned package was separately confirmed by FMooP in native MPC Desktop on 16 December 2026 (Windows 11 x64, MPC Desktop 3.11.0): 10/10 checks passed, no additional issues reported. The same ZIP is now also distributed through the v1.0.1040 release; GitHub reports the identical SHA-256 digest for both copies. The DSP binaries still report Build 1040. Standalone MPC and Force remain on 1.0.1040; no ARM test of the RC1 package is claimed.
 
 | Final RC1 functional check | Result |
 | --- | --- |
