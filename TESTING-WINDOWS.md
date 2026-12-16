@@ -1,6 +1,6 @@
 # Native Windows x64 validation
 
-Developer-reported functional tests by FMooP, 16 December 2026. Host: MPC 3 Desktop on Windows x64. Exact Windows and MPC Desktop versions were not recorded.
+Developer-reported functional tests by FMooP, 16 December 2026. Host: MPC 3 Desktop on Windows x64. Exact versions were not recorded for the initial 1040 and hotfix tests; the final RC1 test used Windows 11 and MPC Desktop 3.11.0.
 
 ## Build 1.0.1040
 
@@ -25,8 +25,21 @@ The developer subsequently confirmed that the patched Windows package worked wit
 
 ## 1.0.1041 RC1
 
-The published [Windows maintenance pre-release](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1041-rc1) packages the confirmed skin correction with updated package metadata. It has not been separately confirmed in native MPC Desktop after versioning. The DSP binaries still report Build 1040. Standalone MPC and Force remain on 1.0.1040; no ARM test of the RC1 package is claimed.
+The published [Windows maintenance pre-release](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1041-rc1) packages the confirmed skin correction with updated package metadata. The final versioned package was separately confirmed by FMooP in native MPC Desktop on 16 December 2026 (Windows 11 x64, MPC Desktop 3.11.0): 10/10 checks passed, no additional issues reported. The DSP binaries still report Build 1040. Standalone MPC and Force remain on 1.0.1040; no ARM test of the RC1 package is claimed.
 
-Next validation: install the published RC1 on Windows x64, record the exact host and OS versions, check all three GLOBAL controls across their twelve divisions, switch pages, save/reload presets and a project copy, and record automation and CPU results separately.
+| Final RC1 functional check | Result |
+| --- | --- |
+| Plugin detection and loading | PASS |
+| All 11 UI pages | PASS |
+| DELAY L DIV operation and visibility | PASS |
+| DELAY R DIV operation and visibility | PASS |
+| MOD DIV operation and visibility | PASS |
+| All three controls remain visible after changing pages | PASS |
+| All eight DSP engines | PASS |
+| INIT Board recall | PASS |
+| Preset save and reload | PASS |
+| MPC project state retention | PASS |
+
+**Result: 10/10 PASS.** No additional notes were reported. The report confirms functional operation, not a separately measured CPU benchmark, automation-specific test, exhaustive division-by-division test or long-duration stress test. These remain outside the scope of this acceptance.
 
 The OpenMPC standalone device records remain in [tested.json](tested.json).

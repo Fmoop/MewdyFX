@@ -4,7 +4,7 @@ Eight stereo pedals in a single insert. Arrange 46 models on a touch-friendly bo
 
 **Build 1040 · Version 1.0.1040** targets **MPC and Force firmware 3.11** and uses the [Akai MPC Plugin Builder SDK 1.2](https://github.com/inmusic-software/mpc-plugin-builder-sdk). The SDK's standalone minimum is MPC OS 3.10.1. FMooP tested this build on **MPC One (Gen2)** and **Akai Force**, both running **firmware 3.11.0**, on 16 December 2026. See [validation](#validation) for current test coverage.
 
-**Windows maintenance update: 1.0.1041 RC1** (16 December 2026). Fixes disappearing GLOBAL division controls in MPC Desktop. Standalone hardware remains on 1.0.1040. The RC1 is a package-only skin update; its DSP binaries remain Build 1040.
+**Windows maintenance update: 1.0.1041 RC1** (16 December 2026). Fixes disappearing GLOBAL division controls in MPC Desktop. Standalone hardware remains on 1.0.1040. The RC1 is a package-only skin update; its DSP binaries remain Build 1040. FMooP confirmed all 10 final functional checks on Windows 11 with MPC Desktop 3.11.0 on 16 December 2026.
 
 | Platform | Version | Download |
 | --- | --- | --- |
@@ -62,7 +62,7 @@ The [archived 1035 demo](https://github.com/Fmoop/MewdyFX/blob/v1.0.1035/media/M
 
 ## Validation
 
-- Build 1040 hardware and Windows packages passed the SDK layout checks. The Windows DLL passed host tests under Wine at 44.1, 48 and 96 kHz. On 16 December 2026, FMooP reported 10/10 successful native Windows x64 MPC Desktop functional checks, then identified a rendering issue affecting three GLOBAL controls. The Windows skin hotfix was subsequently confirmed to work without problems. The versioned 1041 RC1 package contains that fix; a separate native acceptance test of the final RC1 archive has not yet been reported. See [Windows test details](TESTING-WINDOWS.md).
+- Build 1040 hardware and Windows packages passed the SDK layout checks. The Windows DLL passed host tests under Wine at 44.1, 48 and 96 kHz. On 16 December 2026, FMooP reported 10/10 successful native Windows x64 MPC Desktop functional checks, then identified a rendering issue affecting three GLOBAL controls. The Windows skin hotfix was subsequently confirmed to work without problems. The final versioned 1041 RC1 package subsequently passed all 10 developer-reported native functional checks on Windows 11 with MPC Desktop 3.11.0 on 16 December 2026, including the three corrected GLOBAL controls, preset recall and project state retention. See [Windows test details](TESTING-WINDOWS.md).
 - A modified 1035 state loaded in 1040 with 322 matching parameter values and a byte-identical 14,272-byte chunk in ARM32 and ARM64 emulation. FMooP reports successful hardware tests on MPC One (Gen2) and Akai Force running firmware 3.11.0 on 16 December 2026. Back up your own projects before migrating.
 - Local CPU stress tests on Linux x86-64 included a missed block deadline. No CPU figure for real MPC hardware is claimed. [Device reports](tested.json) apply to the exact versions listed there.
 
