@@ -1,4 +1,20 @@
-# MewdyFX 1.0.1035
+# MewdyFX release history
+
+## 1.0.1040 · FMooP
+
+FMooP tested this build on MPC One (Gen2) and Akai Force with firmware 3.11.0 on 16 December 2026.
+
+Changes from the public 1.0.1035 release
+
+- Updated packaging and validation with the Akai MPC Plugin Builder SDK 1.2, targeting firmware 3.11 for MPC and Force.
+- New Windows x64 package for MPC Desktop. The hardware package still contains ARM32 and ARM64.
+- Renamed the plugin from MewdyFX Force to MewdyFX and set the manufacturer to FMooP. The catalog ID `mewdyfx`, UID `MwF2` and 322 parameter positions are retained. [Read the folder migration steps](README.md#upgrade-from-1035) before upgrading.
+- Right-sized delay and reverb buffers. At 44.1 kHz the ARM64 emulator recorded 2,226,496 bytes for 1035 and 1,111,552 bytes for 1040 at initialization, with allocations rounded to 16 bytes. Graphics, host memory, code and stack are excluded.
+- Reduced repeated calculations for pitch and filter processing. Inactive effects skip processing once fades and tails finish.
+- Added stereo-linked output protection for peaks above full scale. It works even with the optional limiter off. Overloaded audio may sound different. This is sample protection, not true-peak limiting.
+- Preserved eight blocks, 46 models and the 61-frame animated controls.
+
+## 1.0.1035
 
 Build 1035 is packaged for distribution through OpenMPC. It includes 46 models across eight reorderable stereo blocks. All 11 pages use the same typeface and size. Colour-coded pedal switches, separate value and unit fields, and 61-frame paw controls make it easier to follow a parameter while turning a Q-Link.
 

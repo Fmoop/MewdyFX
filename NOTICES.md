@@ -2,6 +2,8 @@
 
 ## MPC Plugin Builder SDK
 
+Build 1040 uses version 1.2 of the Akai MPC Plugin Builder SDK.
+
 [SDK and documentation](https://github.com/inmusic-software/mpc-plugin-builder-sdk). The following notice applies to SDK material.
 
 MIT License

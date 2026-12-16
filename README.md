@@ -1,26 +1,38 @@
-# MewdyFX
+# MewdyFX by FMooP
 
-**Eight stereo pedals in one insert.** Pick a model for each block, turn pedals on and off, and swap their order on the touchscreen. Each effect page puts eight parameters on the Q-Links. Each block keeps its colour wherever it goes in the chain.
+Eight stereo pedals in a single insert. Arrange 46 models on a touch-friendly board and use eight Q-Links per effect. MewdyFX is free to use and the DSP source is private.
 
-[Download MewdyFX 1.0.1035](https://github.com/Fmoop/MewdyFX/releases/download/v1.0.1035/MewdyFX-1.0.1035-mpc-sdk.zip) · [Watch the 18-second demo](media/MewdyFX-Demo.mp4) · [Listen to the comparison](https://raw.githubusercontent.com/Fmoop/MewdyFX/v1.0.1035/media/MewdyFX-AB.mp3) · [Report a problem](https://github.com/Fmoop/MewdyFX/issues)
+**Build 1040 · Version 1.0.1040** targets **MPC and Force firmware 3.11** and uses the [Akai MPC Plugin Builder SDK 1.2](https://github.com/inmusic-software/mpc-plugin-builder-sdk). The SDK's standalone minimum is MPC OS 3.10.1. FMooP tested this build on **MPC One (Gen2)** and **Akai Force**, both running **firmware 3.11.0**, on 16 December 2026. See [validation](#validation) for current test coverage.
 
-![MewdyFX Tape delay with eight Q-Link controls and the pedal switches](media/mewdyfx.png)
-
-## Hear what the order changes
-
-Listen to the repeats at the end of the phrase. With drive first, Tape echoes the driven sound. With Tape first, each repeat hits the drive stage alongside the next note.
-
-| Time | Active signal path |
+| Platform | Download |
 | --- | --- |
-| 0–6 s | Dry loop, all pedals off |
-| 6–12 s | Tube → Tape → Plate |
-| 12–18 s | Tape → Tube → Plate |
+| Standalone MPC and Force, ARM32 and ARM64 | [Hardware SDK ZIP](https://github.com/Fmoop/MewdyFX/releases/download/v1.0.1040/MewdyFX-1.0.1040-mpc-sdk.zip) |
+| MPC Desktop on Windows x64 | [Windows package](https://github.com/Fmoop/MewdyFX/releases/download/v1.0.1040/MewdyFX-1040-Windows-x64.zip) |
 
-The same 100 BPM loop plays at matched loudness in all three sections. The audio was rendered offline with the ARM32 plugin under emulation. The images show the Build 1035 skin in a browser preview.
+[OpenMPC listing](https://open-mpc.github.io/#p=mewdyfx) · [Release and checksums](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1040) · [Changes](CHANGELOG.md) · [Support](https://github.com/Fmoop/MewdyFX/issues)
 
-To try it, enable **DRIVE**, **TIME** and **SPACE** on PEDAL. Choose Tube with 49% drive and 70% mix, Tape at 300 and 450 ms with 40% feedback and 35% mix, and Plate at 17% mix. Open ROUTE and put TIME in slot 4 to swap it with DRIVE in the default order. Leave SPACE last.
+![Build 1040 TIME page, standalone SDK preview](media/mewdyfx.png)
 
-![Pedalboard with three effects active](media/board.png)
+## Upgrade from 1035
+
+1. Save a copy of each project and back up your plugin folder and presets. Close the host or shut down the device before removing storage.
+2. Build 1035 was called **MewdyFX Force**. If installed by Plugin Manager, remove that installation in the manager after backing it up. For a manual installation, move the complete folder `MewdyFX - VST - MewdyFX Force` outside all plugin search paths. Check every mounted plugin drive.
+3. Install 1040 once. It appears as **MewdyFX** by **FMooP** in `FMooP - VST - MewdyFX`. Both builds use UID `MwF2`. Leaving both folders installed can cause duplicates. The new folder may require manual cleanup of the old one.
+4. Load a copy of your old project at low monitor volume. Check pedal order, parameter values and automation. Save under a new name and reopen it. To roll back, remove 1040 using the same method you installed it with and restore your original project and [1035](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1035).
+
+## Standalone installation
+
+Enable External Plugin Support under Preferences → Enhancements (Beta) and restart as prompted. With OpenMPC Plugin Manager, enable closed-source listings and check that MewdyFX shows **1.0.1040** before installing. If it still lists 1035, use the hardware ZIP or wait for the next catalog refresh.
+
+For a manual install, extract the hardware ZIP on your computer. Place its complete folder on your SD card or USB drive so that `VST2 Plugins/FMooP - VST - MewdyFX/plugin.json` exists. Keep the drive mounted during use. Choose MewdyFX as an insert and enable a pedal. Use only one installation method.
+
+![Build 1040 pedalboard, SDK preview](media/board.png)
+
+## MPC Desktop on Windows x64
+
+Close MPC Desktop (target version 3.10.2 or later on Intel or AMD). Extract the Windows ZIP into `Documents\MPC 3\VST2 Plugins\` under the actual Windows Documents folder. Keep the entire plugin folder together, including the shared ARM files. Reopen MPC and use **Tools → Rescan 'External' Plugins** if needed. The DLL is unsigned. This package is designed for MPC Desktop and does not include VST3.
+
+![Build 1040 SPACE page, MPC Desktop SDK preview](media/windows.png)
 
 ## 46 models across eight blocks
 
@@ -37,25 +49,20 @@ To try it, enable **DRIVE**, **TIME** and **SPACE** on PEDAL. Choose Tube with 4
 
 Use **INIT** to restore the current model's starting values. **GLOBAL** sets input and output gain, master mix, limiter, bypass, manual tempo and divisions. TIME and SPACE have separate trails switches.
 
-![Routing view with TIME in slot four and DRIVE in slot seven](media/route.png)
+![Routing page, SDK preview](media/route.png)
 
-## Install on standalone hardware
+## Hear the effect order
 
-MewdyFX is a free, closed-source stereo insert for **MPC OS 3.10.1 or later** with External Plugin Support enabled. Build 1035 appears on the device as **MewdyFX Force**. This name and the folder are retained for existing projects.
+The [archived 1035 demo](https://github.com/Fmoop/MewdyFX/blob/v1.0.1035/media/MewdyFX-Demo.mp4) and [audio comparison](https://raw.githubusercontent.com/Fmoop/MewdyFX/v1.0.1035/media/MewdyFX-AB.mp3) demonstrate a dry loop, Tube → Tape → Plate, then Tape → Tube → Plate. Each section lasts six seconds.
 
-1. Back up your projects and previous plugin folder. Close any project using the effect. Under Preferences → Enhancements, enable Enhancements and External Plugin Support. Accept the device prompt and restart if required.
-2. Download the file ending in `-mpc-sdk.zip` from [the release](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1035). GitHub's automatic source archives contain the documentation.
-3. Extract the single folder into `VST2 Plugins` on your SD card or USB drive. The path should be `VST2 Plugins/MewdyFX - VST - MewdyFX Force/plugin.json`. Keep just one copy installed.
-4. Insert the drive and keep it mounted. Open an insert, find **MewdyFX Force** under External Plugins and enable a pedal. A fresh board starts dry.
+## Validation
 
-Once listed, you can also use an [OpenMPC Plugin Manager](https://open-mpc.github.io/install.html) version that supports closed-source entries. Read the closed-source warning before installing. Use one installation method at a time.
-
-## Test coverage
-
-The developer reports that Build 1035 ran for 24 hours on an Akai Force with firmware 3.10.1 without problems. The SDK release uses the same audio binaries, skin and mappings as that build. The package layout and catalog version field changed for distribution. A Gen2 binary is included. Gen2 hardware and installation through the live catalog have yet to be verified.
+- Hardware and Windows packages passed the SDK layout checks. The Windows DLL passed host tests under Wine at 44.1, 48 and 96 kHz. Native MPC Desktop testing is pending.
+- A modified 1035 state loaded in 1040 with 322 matching parameter values and a byte-identical 14,272-byte chunk in ARM32 and ARM64 emulation. FMooP reports successful hardware tests on MPC One (Gen2) and Akai Force running firmware 3.11.0 on 16 December 2026. Back up your own projects before migrating.
+- Local CPU stress tests on Linux x86-64 included a missed block deadline. No CPU figure for real MPC hardware is claimed. [Device reports](tested.json) apply to the exact versions listed there.
 
 ## Support and terms
 
-[Open an issue](https://github.com/Fmoop/MewdyFX/issues/new) with your device, firmware, plugin version, install method, active models, pedal order, steps, expected result and what happened. Please omit serial numbers and private project material.
+[Report a problem](https://github.com/Fmoop/MewdyFX/issues/new) with your device, firmware, version, installation method, active models, pedal order and steps to reproduce. Please exclude serial numbers and private project material.
 
-See [usage terms](LICENSE.txt), [third-party notices](NOTICES.md) and [release notes](CHANGELOG.md). This is an independent plugin. Device names identify the tested hardware.
+[Freeware terms](LICENSE.txt) · [Third-party notices](NOTICES.md). MewdyFX is an independent plugin.
