@@ -1,14 +1,28 @@
 # MewdyFX release history
 
+## 1.0.1041 · FMooP
+
+Unified Maintenance Edition — published on 17 December 2026.
+
+- One public package version for standalone MPC, Akai Force and MPC Desktop Windows x64.
+- Standalone archive derived from the original 1.0.1040 SDK package; only plugin.json and version.xml changed. Existing ARM32 and ARM64 DSP binaries and standalone UI are retained.
+- Windows package includes the GLOBAL DELAY L DIV, DELAY R DIV and MOD DIV rendering fix. Its SHA-256 matches the accepted Windows RC1 archive exactly.
+- Preserved eight stereo effect engines, 46 models, 322 parameter positions, 61-frame rotary animations, UID `MwF2` and V8 state format. No DSP recompilation; internal DSP build remains 1040.
+- Windows functional acceptance: 10/10 on Windows 11 and MPC Desktop 3.11.0, 16 December 2026. Final standalone 1041 hardware acceptance, official SDK validation and catalog validation remain unconfirmed. The catalog still lists 1040 as latest on 17 December.
+- Both platform downloads are attached to a single regular GitHub release containing exactly one SDK ZIP. The previous 1040 release remains available for rollback.
+
+[Release and download](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1041) · [Checksums](SHA256SUMS.txt) · [Windows test report](TESTING-WINDOWS.md) · [Release policy](RELEASE_POLICY.md)
+
+
 ## 1.0.1041 RC1 · FMooP
 
-Windows-only maintenance package, 16 December 2026. Distributed as an additional asset of the v1.0.1040 release to retain the OpenMPC standalone catalog's required single SDK archive.
+Historical Windows-only maintenance package, 16 December 2026. The separately published RC1 was removed from the catalog repository after validation rejected its missing SDK ZIP. The Windows archive was retained in the v1.0.1040 release and is now superseded by the identical Windows payload in the unified v1.0.1041 release.
 
 - Fixed disappearing DELAY L DIV, DELAY R DIV and MOD DIV rotary controls on the GLOBAL page in MPC Desktop.
 - Retained all 61 animation frames per rotary control, all 46 effect algorithms, all 322 parameter positions, UID `MwF2` and V8 preset state format.
 - Package metadata updated to 1.0.1041; DSP binaries remain byte-identical to Build 1040 and retain their internal version. No DSP rebuild or Standalone skin change.
 - FMooP confirmed the underlying Windows hotfix and subsequently the final versioned RC1 package: 10/10 functional checks passed on Windows 11 with MPC Desktop 3.11.0 on 16 December 2026. See [Windows test report](TESTING-WINDOWS.md).
-- Standalone MPC and Force remain on 1.0.1040. The private source generator still needs to incorporate the fix before a full source-based rebuild.
+- At the RC1 stage, standalone MPC and Force remained on 1.0.1040. The private source generator still needs to incorporate the fix before a full source-based rebuild.
 
 [Release and download](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1040) · [SHA-256](SHA256SUMS-1041-RC1.txt)
 

@@ -2,19 +2,17 @@
 
 Eight stereo pedals in a single insert. Arrange 46 models on a touch-friendly board and use eight Q-Links per effect. MewdyFX is free to use and the DSP source is private.
 
-**Build 1040 · Version 1.0.1040** targets **MPC and Force firmware 3.11** and uses the [Akai MPC Plugin Builder SDK 1.2](https://github.com/inmusic-software/mpc-plugin-builder-sdk). The SDK's standalone minimum is MPC OS 3.10.1. FMooP tested this build on **MPC One (Gen2)** and **Akai Force**, both running **firmware 3.11.0**, on 16 December 2026. See [validation](#validation) for current test coverage.
-
-**Windows maintenance update: 1.0.1041 RC1** (16 December 2026). Fixes disappearing GLOBAL division controls in MPC Desktop. Standalone hardware remains on 1.0.1040. The current Windows release is now published in the dedicated [MewdyFX-Windows repository](https://github.com/Fmoop/MewdyFX-Windows). This repository remains the standalone MPC/Force release channel. The RC1 is a package-only skin update; its DSP binaries remain Build 1040. FMooP confirmed all 10 final functional checks on Windows 11 with MPC Desktop 3.11.0 on 16 December 2026.
+**Version 1.0.1041 — Unified Maintenance Edition** was published on 17 December 2026 for standalone MPC, Akai Force (ARM32 and ARM64), and MPC Desktop on Windows x64. It targets firmware **3.11.0** and is packaged on the [Akai MPC Plugin Builder SDK 1.2](https://github.com/inmusic-software/mpc-plugin-builder-sdk) basis. This is a package-only maintenance release: internal DSP binaries remain Build 1040. The standalone SDK archive differs from 1040 only in its two version metadata files; Windows contains the tested GLOBAL rendering fix.
 
 | Platform | Version | Download |
 | --- | --- | --- |
-| Standalone MPC and Force, ARM32 and ARM64 | 1.0.1040 (stable) | [Hardware SDK ZIP](https://github.com/Fmoop/MewdyFX/releases/download/v1.0.1040/MewdyFX-1.0.1040-mpc-sdk.zip) |
-| MPC Desktop on Windows x64 | 1.0.1041 RC1 (Windows maintenance package) | [Windows maintenance ZIP](https://github.com/Fmoop/MewdyFX-Windows/releases/download/v1.0.1041-rc1/MewdyFX-1041-Windows-x64-RC1.zip) |
-| MPC Desktop on Windows x64 | 1.0.1040 (legacy rollback, retained temporarily) | [Windows rollback ZIP](https://github.com/Fmoop/MewdyFX/releases/download/v1.0.1040/MewdyFX-1040-Windows-x64.zip) |
+| Standalone MPC and Force, ARM32 / ARM64 | 1.0.1041 | [Hardware SDK ZIP](https://github.com/Fmoop/MewdyFX/releases/download/v1.0.1041/MewdyFX-1.0.1041-mpc-sdk.zip) |
+| MPC Desktop on Windows x64 | 1.0.1041 | [Windows ZIP](https://github.com/Fmoop/MewdyFX/releases/download/v1.0.1041/MewdyFX-1.0.1041-windows-x64.zip) |
+| Both platforms — rollback | 1.0.1040 | [Previous release](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1040) |
 
-[Release downloads](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1040) · [Windows releases](https://github.com/Fmoop/MewdyFX-Windows/releases) · [RC1 SHA-256](https://github.com/Fmoop/MewdyFX-Windows/blob/main/SHA256SUMS.txt) · [Native Windows test report](https://github.com/Fmoop/MewdyFX-Windows/blob/main/TESTING-WINDOWS.md)
+**Validation status:** Windows 1.0.1041 is byte-identical to the RC1 archive that passed all ten native functional checks on Windows 11 with MPC Desktop 3.11.0. Standalone 1040 was tested on MPC One (Gen2) and Akai Force; the final 1041 hardware acceptance is not yet reported. GitHub lists 1041 as a regular release, but as checked on 17 December 2026 the OpenMPC catalog still lists 1040 as its latest stable version. See [validation](#validation) for details.
 
-[OpenMPC listing](https://open-mpc.github.io/#p=mewdyfx) · [Release and checksums](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1040) · [Changes](CHANGELOG.md) · [Support](https://github.com/Fmoop/MewdyFX/issues)
+[Release notes](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1041) · [SHA-256 checksums](https://github.com/Fmoop/MewdyFX/releases/download/v1.0.1041/SHA256SUMS.txt) · [Checksum reference](SHA256SUMS.txt) · [Windows test report](TESTING-WINDOWS.md) · [OpenMPC listing](https://open-mpc.github.io/#p=mewdyfx) · [Changes](CHANGELOG.md) · [Release policy](RELEASE_POLICY.md) · [Support](https://github.com/Fmoop/MewdyFX/issues)
 
 ![Build 1040 TIME page, standalone SDK preview](media/mewdyfx.png)
 
@@ -22,12 +20,16 @@ Eight stereo pedals in a single insert. Arrange 46 models on a touch-friendly bo
 
 1. Save a copy of each project and back up your plugin folder and presets. Close the host or shut down the device before removing storage.
 2. Build 1035 was called **MewdyFX Force**. If installed by Plugin Manager, remove that installation in the manager after backing it up. For a manual installation, move the complete folder `MewdyFX - VST - MewdyFX Force` outside all plugin search paths. Check every mounted plugin drive.
-3. Install 1040 once. It appears as **MewdyFX** by **FMooP** in `FMooP - VST - MewdyFX`. Both builds use UID `MwF2`. Leaving both folders installed can cause duplicates. The new folder may require manual cleanup of the old one.
-4. Load a copy of your old project at low monitor volume. Check pedal order, parameter values and automation. Save under a new name and reopen it. To roll back, remove 1040 using the same method you installed it with and restore your original project and [1035](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1035).
+3. Install the selected release once. It appears as **MewdyFX** by **FMooP** in `FMooP - VST - MewdyFX`. Both builds use UID `MwF2`. Leaving both folders installed can cause duplicates. The new folder may require manual cleanup of the old one.
+4. Load a copy of your old project at low monitor volume. Check pedal order, parameter values and automation. Save under a new name and reopen it. To roll back to the original 1035 installation, remove the new version using the same method you installed it with and restore your original project and [1035](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1035).
+
+## Upgrade from 1040 / 1041 RC1
+
+Back up projects, presets and the complete existing plugin folder. Close the host or shut down the device, remove the old folder from all plugin search paths and install only the package for your platform. Reopen a copy of a project, verify the state and save under a new name. The UID stays `MwF2`. Restore the backed-up folder and projects or use [1.0.1040](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1040) if rollback is needed. Windows RC1 users already have the identical Windows payload.
 
 ## Standalone installation
 
-Enable External Plugin Support under Preferences → Enhancements (Beta) and restart as prompted. With OpenMPC Plugin Manager, enable closed-source listings and check that MewdyFX shows **1.0.1040** before installing. If it still lists 1035, use the hardware ZIP or wait for the next catalog refresh.
+Enable External Plugin Support under Preferences → Enhancements (Beta) and restart as prompted. With OpenMPC Plugin Manager, enable closed-source listings and check the offered version. Version 1.0.1041 is available directly on GitHub; if the manager still lists 1040, retain that hardware-tested release until 1041 is accepted by the catalog, or install 1041 manually for testing.
 
 For a manual install, extract the hardware ZIP on your computer. Place its complete folder on your SD card or USB drive so that `VST2 Plugins/FMooP - VST - MewdyFX/plugin.json` exists. Keep the drive mounted during use. Choose MewdyFX as an insert and enable a pedal. Use only one installation method.
 
@@ -35,7 +37,7 @@ For a manual install, extract the hardware ZIP on your computer. Place its compl
 
 ## MPC Desktop on Windows x64
 
-Close MPC Desktop (target version 3.10.2 or later on Intel or AMD). Back up your projects, presets and current plugin folder. Download the Windows maintenance ZIP above for the GLOBAL rendering fix. It is the tested RC1 package, now published separately in [MewdyFX-Windows](https://github.com/Fmoop/MewdyFX-Windows/releases/tag/v1.0.1041-rc1). Move the old plugin folder outside the search path and extract the Windows ZIP into `Documents\MPC 3\VST2 Plugins\` under the actual Windows Documents folder. Keep the entire plugin folder together, including the shared ARM files. Reopen MPC and use **Tools → Rescan 'External' Plugins** if needed. The DLL is unsigned. This package is designed for MPC Desktop and does not include VST3. Keep only one version installed (UID `MwF2`). If the RC1 causes problems, close MPC Desktop and restore the backed-up 1040 installation. Use a copy of your project for testing.
+Close MPC Desktop (target version 3.10.2 or later on Intel or AMD). Back up your projects, presets and current plugin folder. Download the unified release's Windows 1.0.1041 ZIP above for the GLOBAL rendering fix. Its contents are identical to the accepted RC1 archive. The separate [MewdyFX-Windows repository](https://github.com/Fmoop/MewdyFX-Windows) retains earlier Windows release history; use the unified release for the current package. Move the old plugin folder outside the search path and extract the Windows ZIP into `Documents\MPC 3\VST2 Plugins\` under the actual Windows Documents folder. Keep the entire plugin folder together, including the shared ARM files. Reopen MPC and use **Tools → Rescan 'External' Plugins** if needed. The DLL is unsigned. This package is designed for MPC Desktop and does not include VST3. Keep only one version installed (UID `MwF2`). If 1.0.1041 causes problems, close MPC Desktop and restore the backed-up 1040 installation. Use a copy of your project for testing.
 
 ![Build 1040 SPACE page, MPC Desktop SDK preview](media/windows.png)
 
@@ -62,9 +64,19 @@ The [archived 1035 demo](https://github.com/Fmoop/MewdyFX/blob/v1.0.1035/media/M
 
 ## Validation
 
-- Build 1040 hardware and Windows packages passed the SDK layout checks. The Windows DLL passed host tests under Wine at 44.1, 48 and 96 kHz. On 16 December 2026, FMooP reported 10/10 successful native Windows x64 MPC Desktop functional checks, then identified a rendering issue affecting three GLOBAL controls. The Windows skin hotfix was subsequently confirmed to work without problems. The final versioned 1041 RC1 package subsequently passed all 10 developer-reported native functional checks on Windows 11 with MPC Desktop 3.11.0 on 16 December 2026, including the three corrected GLOBAL controls, preset recall and project state retention. See [Windows test details](https://github.com/Fmoop/MewdyFX-Windows/blob/main/TESTING-WINDOWS.md).
-- A modified 1035 state loaded in 1040 with 322 matching parameter values and a byte-identical 14,272-byte chunk in ARM32 and ARM64 emulation. FMooP reports successful hardware tests on MPC One (Gen2) and Akai Force running firmware 3.11.0 on 16 December 2026. Back up your own projects before migrating.
-- Local CPU stress tests on Linux x86-64 included a missed block deadline. No CPU figure for real MPC hardware is claimed. [Device reports](tested.json) apply to the exact versions listed there.
+| Check | Result as of 17 December 2026 |
+| --- | --- |
+| GitHub 1.0.1041 release and expected three assets | Published / confirmed |
+| Archive and version metadata checks | Local preflight passed, as recorded in release notes |
+| Windows 1.0.1041 SHA-256 | Matches the tested RC1 exactly |
+| Native Windows 11 / MPC Desktop 3.11.0 | 10/10 functional checks passed on 16 December (identical RC1 payload) |
+| Standalone 1.0.1040 on Force and MPC One (Gen2) / firmware 3.11.0 | Developer-reported PASS on 16 December |
+| Standalone 1.0.1041 on Force and MPC One (Gen2) | Final acceptance pending |
+| Official SDK validation of final 1.0.1041 | Not yet confirmed |
+| OpenMPC catalog 1.0.1041 | Pending; latest listed is 1.0.1040 |
+| CPU benchmark, automation-specific and long-duration stress testing | Not confirmed for 1.0.1041 |
+
+The Windows functional report is [here](TESTING-WINDOWS.md). Historical 1040 SDK checks, Wine host tests at 44.1/48/96 kHz and ARM emulation preset compatibility checks apply to that build. In emulation a modified 1035 state loaded in 1040 with 322 matching parameter values and a byte-identical 14,272-byte chunk. A previous local CPU stress test on Linux x86-64 included a missed block deadline; no real MPC CPU figure is claimed. The 1040 catalog records a missing max_glibc declaration as a warning. [Device reports](tested.json) refer to the exact versions listed, not later packages. Back up your projects before upgrading.
 
 ## Support and terms
 
