@@ -26,5 +26,19 @@
     "device": "Akai Force",
     "firmware": "3.11.0",
     "date": "2026-12-16"
+  },
+  {
+    "id": "mewdyfx",
+    "version": "1.0.1041",
+    "device": "Akai Force",
+    "firmware": "3.11.0",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "mewdyfx",
+    "version": "1.0.1041",
+    "device": "MPC One (Gen2)",
+    "firmware": "3.11.0",
+    "date": "2026-12-17"
   }
 ]

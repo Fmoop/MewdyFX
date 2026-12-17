@@ -10,9 +10,9 @@ Eight stereo pedals in a single insert. Arrange 46 models on a touch-friendly bo
 | MPC Desktop on Windows x64 | 1.0.1041 | [Windows ZIP](https://github.com/Fmoop/MewdyFX/releases/download/v1.0.1041/MewdyFX-1.0.1041-windows-x64.zip) |
 | Both platforms — rollback | 1.0.1040 | [Previous release](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1040) |
 
-**Validation status:** Windows 1.0.1041 is byte-identical to the RC1 archive that passed all ten native functional checks on Windows 11 with MPC Desktop 3.11.0. Standalone 1040 was tested on MPC One (Gen2) and Akai Force; the final 1041 hardware acceptance is not yet reported. GitHub lists 1041 as a regular release, but as checked on 17 December 2026 the OpenMPC catalog still lists 1040 as its latest stable version. See [validation](#validation) for details.
+**Validation status:** Windows 1.0.1041 is byte-identical to the RC1 archive that passed all ten native functional checks on Windows 11 with MPC Desktop 3.11.0. On 17 December 2026, FMooP also confirmed that standalone 1.0.1041 runs without problems on Akai Force and MPC One (Gen2). See [standalone test report](TESTING-STANDALONE.md). GitHub lists 1041 as a regular release, but as checked on 17 December 2026 the OpenMPC catalog still lists 1040 as its latest stable version. See [validation](#validation) for details.
 
-[Release notes](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1041) · [SHA-256 checksums](https://github.com/Fmoop/MewdyFX/releases/download/v1.0.1041/SHA256SUMS.txt) · [Checksum reference](SHA256SUMS.txt) · [Windows test report](TESTING-WINDOWS.md) · [OpenMPC listing](https://open-mpc.github.io/#p=mewdyfx) · [Changes](CHANGELOG.md) · [Release policy](RELEASE_POLICY.md) · [Support](https://github.com/Fmoop/MewdyFX/issues)
+[Release notes](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1041) · [SHA-256 checksums](https://github.com/Fmoop/MewdyFX/releases/download/v1.0.1041/SHA256SUMS.txt) · [Checksum reference](SHA256SUMS.txt) · [Windows test report](TESTING-WINDOWS.md) · [Standalone test report](TESTING-STANDALONE.md) · [OpenMPC listing](https://open-mpc.github.io/#p=mewdyfx) · [Changes](CHANGELOG.md) · [Release policy](RELEASE_POLICY.md) · [Support](https://github.com/Fmoop/MewdyFX/issues)
 
 ![Build 1040 TIME page, standalone SDK preview](media/mewdyfx.png)
 
@@ -29,7 +29,7 @@ Back up projects, presets and the complete existing plugin folder. Close the hos
 
 ## Standalone installation
 
-Enable External Plugin Support under Preferences → Enhancements (Beta) and restart as prompted. With OpenMPC Plugin Manager, enable closed-source listings and check the offered version. Version 1.0.1041 is available directly on GitHub; if the manager still lists 1040, retain that hardware-tested release until 1041 is accepted by the catalog, or install 1041 manually for testing.
+Enable External Plugin Support under Preferences → Enhancements (Beta) and restart as prompted. With OpenMPC Plugin Manager, enable closed-source listings and check the offered version. Version 1.0.1041 is available directly on GitHub; if the manager still lists 1040, retain that hardware-tested release until 1041 is accepted by the catalog, or install the developer-tested 1041 SDK archive manually.
 
 For a manual install, extract the hardware ZIP on your computer. Place its complete folder on your SD card or USB drive so that `VST2 Plugins/FMooP - VST - MewdyFX/plugin.json` exists. Keep the drive mounted during use. Choose MewdyFX as an insert and enable a pedal. Use only one installation method.
 
@@ -71,7 +71,7 @@ The [archived 1035 demo](https://github.com/Fmoop/MewdyFX/blob/v1.0.1035/media/M
 | Windows 1.0.1041 SHA-256 | Matches the tested RC1 exactly |
 | Native Windows 11 / MPC Desktop 3.11.0 | 10/10 functional checks passed on 16 December (identical RC1 payload) |
 | Standalone 1.0.1040 on Force and MPC One (Gen2) / firmware 3.11.0 | Developer-reported PASS on 16 December |
-| Standalone 1.0.1041 on Force and MPC One (Gen2) | Final acceptance pending |
+| Standalone 1.0.1041 on Force and MPC One (Gen2) | Developer-reported PASS on 17 December; no issues reported |
 | Official SDK validation of final 1.0.1041 | Not yet confirmed |
 | OpenMPC catalog 1.0.1041 | Pending; latest listed is 1.0.1040 |
 | CPU benchmark, automation-specific and long-duration stress testing | Not confirmed for 1.0.1041 |

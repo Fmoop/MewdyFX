@@ -8,7 +8,7 @@ Unified Maintenance Edition — published on 17 December 2026.
 - Standalone archive derived from the original 1.0.1040 SDK package; only plugin.json and version.xml changed. Existing ARM32 and ARM64 DSP binaries and standalone UI are retained.
 - Windows package includes the GLOBAL DELAY L DIV, DELAY R DIV and MOD DIV rendering fix. Its SHA-256 matches the accepted Windows RC1 archive exactly.
 - Preserved eight stereo effect engines, 46 models, 322 parameter positions, 61-frame rotary animations, UID `MwF2` and V8 state format. No DSP recompilation; internal DSP build remains 1040.
-- Windows functional acceptance: 10/10 on Windows 11 and MPC Desktop 3.11.0, 16 December 2026. Final standalone 1041 hardware acceptance, official SDK validation and catalog validation remain unconfirmed. The catalog still lists 1040 as latest on 17 December.
+- Windows functional acceptance: 10/10 on Windows 11 and MPC Desktop 3.11.0, 16 December 2026. On 17 December 2026 FMooP confirmed that standalone 1.0.1041 runs without problems on Akai Force and MPC One (Gen2). Official SDK validation and catalog validation remain unconfirmed. The catalog still lists 1040 as latest on 17 December.
 - Both platform downloads are attached to a single regular GitHub release containing exactly one SDK ZIP. The previous 1040 release remains available for rollback.
 
 [Release and download](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1041) · [Checksums](SHA256SUMS.txt) · [Windows test report](TESTING-WINDOWS.md) · [Release policy](RELEASE_POLICY.md)

@@ -46,4 +46,4 @@ The published [Windows maintenance package](https://github.com/Fmoop/MewdyFX/rel
 
 Published 17 December 2026: [Windows x64 ZIP](https://github.com/Fmoop/MewdyFX/releases/download/v1.0.1041/MewdyFX-1.0.1041-windows-x64.zip). GitHub reports the SHA-256 digest `134c7cc040a52dc388e1b76ce66420e1696b38ce3b4a4cf438f5c21456ab9cf1`, matching the tested RC1 archive and the historical checksum file exactly. Therefore the ten recorded functional checks apply to the identical Windows payload; this is not a new independent test on 17 December. No new CPU, automation, exhaustive division-by-division or long-duration test has been claimed. The DLL remains unsigned and the internal DSP build is 1040.
 
-The unified release also contains a standalone SDK archive. Standalone 1.0.1041 hardware acceptance is pending. The OpenMPC standalone device records remain in [tested.json](tested.json), unchanged until tests of the exact version are confirmed.
+The unified release also contains a standalone SDK archive. FMooP confirmed standalone 1.0.1041 on Akai Force and MPC One (Gen2) on 17 December 2026. See [standalone test report](TESTING-STANDALONE.md) and [tested.json](tested.json).
