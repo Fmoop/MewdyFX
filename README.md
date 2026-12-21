@@ -83,3 +83,5 @@ The Windows functional report is [here](TESTING-WINDOWS.md). Historical 1040 SDK
 [Report a problem](https://github.com/Fmoop/MewdyFX/issues/new) with your device, firmware, version, installation method, active models, pedal order and steps to reproduce. Please exclude serial numbers and private project material.
 
 [Freeware terms](LICENSE.txt) · [Third-party notices](NOTICES.md). MewdyFX is an independent plugin.
+
+For bug reports, feature requests and troubleshooting, see [FMooP support guidelines](SUPPORT.md) and [GitHub Issues](https://github.com/Fmoop/MewdyFX/issues).
