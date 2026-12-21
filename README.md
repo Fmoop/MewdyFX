@@ -10,7 +10,7 @@ Eight stereo pedals in a single insert. Arrange 46 models on a touch-friendly bo
 | MPC Desktop on Windows x64 | 1.0.1041 | [Windows ZIP](https://github.com/Fmoop/MewdyFX/releases/download/v1.0.1041/MewdyFX-1.0.1041-windows-x64.zip) |
 | Both platforms — rollback | 1.0.1040 | [Previous release](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1040) |
 
-**Validation status:** Windows 1.0.1041 is byte-identical to the RC1 archive that passed all ten native functional checks on Windows 11 with MPC Desktop 3.11.0. On 17 December 2026, FMooP also confirmed that standalone 1.0.1041 runs without problems on Akai Force and MPC One (Gen2). See [standalone test report](TESTING-STANDALONE.md). GitHub lists 1041 as a regular release, but as checked on 17 December 2026 the OpenMPC catalog still lists 1040 as its latest stable version. See [validation](#validation) for details.
+**Validation status:** Windows 1.0.1041 is byte-identical to the RC1 archive that passed all ten native functional checks on Windows 11 with MPC Desktop 3.11.0. On 17 December 2026, FMooP also confirmed that standalone 1.0.1041 runs without problems on Akai Force and MPC One (Gen2). See [standalone test report](TESTING-STANDALONE.md). GitHub lists 1041 as a regular release. The earlier [catalog validation issue #1699](https://github.com/open-mpc/mpc-vst-plugins/issues/1699) is closed as of 21 December 2026; the currently displayed catalog version has not been independently confirmed. See [validation](#validation) for details.
 
 [Release notes](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1041) · [SHA-256 checksums](https://github.com/Fmoop/MewdyFX/releases/download/v1.0.1041/SHA256SUMS.txt) · [Checksum reference](SHA256SUMS.txt) · [Windows test report](TESTING-WINDOWS.md) · [Standalone test report](TESTING-STANDALONE.md) · [OpenMPC listing](https://open-mpc.github.io/#p=mewdyfx) · [Changes](CHANGELOG.md) · [Release policy](RELEASE_POLICY.md) · [Support](https://github.com/Fmoop/MewdyFX/issues)
 
@@ -73,7 +73,7 @@ The [archived 1035 demo](https://github.com/Fmoop/MewdyFX/blob/v1.0.1035/media/M
 | Standalone 1.0.1040 on Force and MPC One (Gen2) / firmware 3.11.0 | Developer-reported PASS on 16 December |
 | Standalone 1.0.1041 on Force and MPC One (Gen2) | Developer-reported PASS on 17 December; no issues reported |
 | Official SDK validation of final 1.0.1041 | Not yet confirmed |
-| OpenMPC catalog 1.0.1041 | Pending; latest listed is 1.0.1040 |
+| OpenMPC catalog 1.0.1041 | Earlier validation issue #1699 closed; live listing not independently confirmed (21 December 2026) |
 | CPU benchmark, automation-specific and long-duration stress testing | Not confirmed for 1.0.1041 |
 
 The Windows functional report is [here](TESTING-WINDOWS.md). Historical 1040 SDK checks, Wine host tests at 44.1/48/96 kHz and ARM emulation preset compatibility checks apply to that build. In emulation a modified 1035 state loaded in 1040 with 322 matching parameter values and a byte-identical 14,272-byte chunk. A previous local CPU stress test on Linux x86-64 included a missed block deadline; no real MPC CPU figure is claimed. The 1040 catalog records a missing max_glibc declaration as a warning. [Device reports](tested.json) refer to the exact versions listed, not later packages. Back up your projects before upgrading.
