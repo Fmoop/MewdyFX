@@ -16,17 +16,6 @@ Eight stereo pedals in a single insert. Arrange 46 models on a touch-friendly bo
 
 ![Build 1040 TIME page, standalone SDK preview](media/mewdyfx.png)
 
-## Upgrade from 1035
-
-1. Save a copy of each project and back up your plugin folder and presets. Close the host or shut down the device before removing storage.
-2. Build 1035 was called **MewdyFX Force**. If installed by Plugin Manager, remove that installation in the manager after backing it up. For a manual installation, move the complete folder `MewdyFX - VST - MewdyFX Force` outside all plugin search paths. Check every mounted plugin drive.
-3. Install the selected release once. It appears as **MewdyFX** by **FMooP** in `FMooP - VST - MewdyFX`. Both builds use UID `MwF2`. Leaving both folders installed can cause duplicates. The new folder may require manual cleanup of the old one.
-4. Load a copy of your old project at low monitor volume. Check pedal order, parameter values and automation. Save under a new name and reopen it. To roll back to the original 1035 installation, remove the new version using the same method you installed it with and restore your original project and [1035](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1035).
-
-## Upgrade from 1040 / 1041 RC1
-
-Back up projects, presets and the complete existing plugin folder. Close the host or shut down the device, remove the old folder from all plugin search paths and install only the package for your platform. Reopen a copy of a project, verify the state and save under a new name. The UID stays `MwF2`. Restore the backed-up folder and projects or use [1.0.1040](https://github.com/Fmoop/MewdyFX/releases/tag/v1.0.1040) if rollback is needed. Windows RC1 users already have the identical Windows payload.
-
 ## Standalone installation
 
 Enable External Plugin Support under Preferences → Enhancements (Beta) and restart as prompted. With OpenMPC Plugin Manager, enable closed-source listings and check the offered version. Version 1.0.1041 is available directly on GitHub; if the manager still lists 1040, retain that hardware-tested release until 1041 is accepted by the catalog, or install the developer-tested 1041 SDK archive manually.
